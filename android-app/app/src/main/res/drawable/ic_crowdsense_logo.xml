@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle (Deep Indigo) -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M60,60m-56,0a56,56 0,1 1,112 0a56,56 0,1 1,-112 0" />
+
+    <!-- Outer Radar Pulse Ring (Teal) -->
+    <path
+        android:strokeColor="#14B8A6"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M60,60m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0" />
+
+    <!-- Center Person Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,36c-5.5,0 -10,4.5 -10,10s4.5,10 10,10s10,-4.5 10,-10S65.5,36 60,36z" />
+
+    <!-- Center Person Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60c-11,0 -20,5.5 -20,12.5V78h40v-5.5C80,65.5 71,60 60,60z" />
+
+    <!-- Left Person -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M36,44c-3.8,0 -7,3.2 -7,7s3.2,7 7,7s7,-3.2 7,-7S39.8,44 36,44zM36,61c-6.5,0 -12,3.5 -12,8v4h13v-3c0,-3.5 1.8,-6.6 4.6,-8.5C39.8,61.2 37.9,61 36,61z" />
+
+    <!-- Right Person -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M84,44c-3.8,0 -7,3.2 -7,7s3.2,7 7,7s7,-3.2 7,-7S87.8,44 84,44zM84,61c-1.9,0 -3.8,0.2 -5.6,0.5c2.8,1.9 4.6,5 4.6,8.5v3h13v-4C96,64.5 90.5,61 84,61z" />
+</vector>
